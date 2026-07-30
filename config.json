@@ -1,0 +1,26 @@
+{
+  "email_notifications": {
+    "enabled": true,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "from_email": "your-email@gmail.com",
+    "password": "your-app-password",
+    "to_email": "your-email@gmail.com"
+  },
+  "job_search": {
+    "locations": ["Remote", "Bangalore", "Hyderabad", "Pune", "India"],
+    "max_applications_per_day": 10,
+    "min_match_score": 2,
+    "platforms": ["Indeed", "LinkedIn"]
+  },
+  "filters": {
+    "job_types": ["Full-time", "Contract", "Part-time"],
+    "experience_level": ["Entry Level", "Mid Level", "Senior"],
+    "excluded_companies": [],
+    "minimum_salary": null
+  },
+  "schedule": {
+    "run_every_hours": 6,
+    "check_times": ["09:00", "15:00", "21:00"]
+  }
+}

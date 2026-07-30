@@ -1,0 +1,60 @@
+{
+  "platforms": {
+    "indeed": {
+      "enabled": true,
+      "max_applications": 5,
+      "email": "yalamakurivarshitha@gmail.com",
+      "password": "Varshi@3776",
+      "note": "IMPORTANT: Add your Indeed password. If you don't have an Indeed account, create one at indeed.com"
+    },
+    "linkedin": {
+      "enabled": true,
+      "max_applications": 10,
+      "email": "yalamakurivarshitha@gmail.com",
+      "password": "Varshi@3776",
+      "note": "IMPORTANT: Replace with your actual LinkedIn password"
+    },
+    "naukri": {
+      "enabled": false,
+      "max_applications": 5,
+      "email": "yalamakurivarshitha@gmail.com",
+      "password": "Varshi@3776",
+      "note": "IMPORTANT: Replace with your actual LinkedIn passwor"
+    }
+  },
+  "search": {
+    "locations": [
+      "Bangalore",
+      "Mysore",
+      "Hyderabad",
+      "Chennai"
+    ],
+    "job_types": [
+      "Full-time",
+      "Contract"
+    ],
+    "experience_level": [
+      "Entry Level",
+      "Mid Level"
+    ],
+    "note": "ONLY applying to jobs in these 4 cities: Bangalore, Mysore, Hyderabad, Chennai"
+  },
+  "safety": {
+    "max_applications_per_day": 15,
+    "delay_between_applications": 60,
+    "headless_mode": false,
+    "note": "Browser visible so you can watch applications. Set headless_mode to true to hide browser."
+  },
+  "filters": {
+    "excluded_companies": [],
+    "minimum_match_score": 1,
+    "only_easy_apply": true,
+    "note": "Minimum 1 skill match. Only Easy Apply jobs for faster automation."
+  },
+  "account_info": {
+    "note": "All three platforms use the same email: yalamakurivarshitha@gmail.com",
+    "indeed_account_required": "Yes - Create account at indeed.com if you don't have one",
+    "linkedin_account_required": "Yes - You already have this",
+    "naukri_account_required": "Optional - Currently disabled"
+  }
+}
